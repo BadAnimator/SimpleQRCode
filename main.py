@@ -4,9 +4,6 @@ import telebot
 import requests
 import qrcode
 import time
-from dotenv import load_dotenv
-
-load_dotenv()
 
 bot = telebot.TeleBot("8540881896:AAH_jeYaEFfN48ZqTao1LSSsAAH75NzN0dI")
 
