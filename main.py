@@ -1,5 +1,5 @@
 import os
-os.system("pip install PyTelegramBot requests qrcode")
+os.system("pip instal requests qrcode")
 import telebot
 import requests
 import qrcode
