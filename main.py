@@ -1,5 +1,5 @@
 import os
-os.system("pip install requests qrcode")
+os.system("pip install requests qrcode Pillow")
 import telebot
 import requests
 import qrcode
